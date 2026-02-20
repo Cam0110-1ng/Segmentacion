@@ -1,0 +1,13 @@
+﻿  Frame_diff.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(58,1): error C1071: no se esperaba el final de archivo encontrado en el comentario
+  Main_frame_diff.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Main_frame_diff.cpp(40,1): error C1071: no se esperaba el final de archivo encontrado en el comentario
+  gmm_segmenter.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\gmm_segmenter.h(27,4): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+  (compilando archivo de origen "gmm_segmenter.cpp")
+  
+  main_gmm.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\gmm_segmenter.h(27,4): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+  (compilando archivo de origen "main_gmm.cpp")
+  
+  Generando código...

@@ -1,0 +1,479 @@
+﻿  Frame_diff.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(1,1): error C2059: error de sintaxis: '/'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(1,2): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(3,1): error C2653: 'FrameDifferencer': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(6,7): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(6,22): error C2065: 'threshold_val': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(7,5): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(7,15): error C2065: 'min_contour_area': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(8,5): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(8,20): error C2065: 'learning_rate': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(9,1): error C2059: error de sintaxis: '{'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(9,1): error C2143: error de sintaxis: falta ';' delante de '{'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(9,1): error C2447: '{': falta el encabezado de función (¿lista formal de estilo anterior?)
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(15,6): error C2653: 'FrameDifferencer': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(15,44): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(15,38): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(15,51): error C2143: error de sintaxis: falta ',' delante de '&'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,18): error C2065: 'frame': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,25): error C2065: 'background_': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,38): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,42): error C2065: 'COLOR_BGR2GRAY': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(16,9): error C3861: 'cvtColor': no se encontró el identificador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,1): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,9): error C2653: 'FrameDifferencer': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,5): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,27): error C2146: error de sintaxis: falta ';' delante del identificador 'process'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,41): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,57): error C2143: error de sintaxis: falta ';' delante de '{'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(19,57): error C2447: '{': falta el encabezado de función (¿lista formal de estilo anterior?)
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,6): error C2039: "vector": no es un miembro de "std"
+      C:\Users\57300\Desktop\Pro Image\Taller_colores\predefined C++ types (compiler internal)(359,11):
+      vea la declaración de 'std'
+  
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,13): error C2065: 'cv': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,13): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,17): error C2065: 'Rect': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,6): error C7568: falta la lista de argumentos después de la plantilla de función supuesta "vector"
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,23): error C2653: 'FrameDifferencer': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,58): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,52): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(32,65): error C2143: error de sintaxis: falta ',' delante de '&'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,10): error C2039: "vector": no es un miembro de "std"
+      C:\Users\57300\Desktop\Pro Image\Taller_colores\predefined C++ types (compiler internal)(359,11):
+      vea la declaración de 'std'
+  
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,22): error C2039: "vector": no es un miembro de "std"
+      C:\Users\57300\Desktop\Pro Image\Taller_colores\predefined C++ types (compiler internal)(359,11):
+      vea la declaración de 'std'
+  
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,10): error C2065: 'vector': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,22): error C2065: 'vector': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,29): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,33): error C2065: 'Point': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(33,41): error C2065: 'contours': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(34,10): error C2039: "vector": no es un miembro de "std"
+      C:\Users\57300\Desktop\Pro Image\Taller_colores\predefined C++ types (compiler internal)(359,11):
+      vea la declaración de 'std'
+  
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(34,17): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(34,21): error C2065: 'Rect': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(34,10): error C2065: 'vector': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(34,27): error C2065: 'boxes': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(36,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(36,13): error C2146: error de sintaxis: falta ';' delante del identificador 'temp'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(36,13): error C2065: 'temp': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(36,20): error C2065: 'mask': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,22): error C2065: 'temp': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,28): error C2065: 'contours': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,38): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,42): error C2065: 'RETR_EXTERNAL': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(38,9): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(38,13): error C2065: 'CHAIN_APPROX_SIMPLE': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(37,9): error C3861: 'findContours': no se encontró el identificador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(40,26): error C2065: 'contours': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(40,22): error C2530: 'c': se deben inicializar las referencias
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(40,22): error C3531: 'c': un símbolo cuyo tipo contiene 'auto' debe tener un inicializador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(40,24): error C2143: error de sintaxis: falta ';' delante de ':'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(40,34): error C2143: error de sintaxis: falta ';' delante de ')'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(41,13): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(41,17): error C3861: 'contourArea': no se encontró el identificador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(42,13): error C2065: 'boxes': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(42,29): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(42,33): error C3861: 'boundingRect': no se encontró el identificador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(45,12): error C2065: 'boxes': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(48,6): error C2653: 'FrameDifferencer': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(48,47): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(48,41): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(48,54): error C2143: error de sintaxis: falta ',' delante de '&'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(51,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(51,13): error C2146: error de sintaxis: falta ';' delante del identificador 'gray'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(51,13): error C2065: 'gray': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,18): error C2065: 'frame': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,25): error C2065: 'gray': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,31): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,35): error C2065: 'COLOR_BGR2GRAY': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(52,9): error C3861: 'cvtColor': no se encontró el identificador
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(54,5): error C2653: 'cv': no es un nombre de clase o espacio de nombres
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(54,21): error C2065: 'background_': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(55,9): error C2065: 'gray': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(56,9): error C2065: 'background_': identificador no declarado
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Frame_diff.cpp(54,9): error C3861: 'addWeighted': no se encontró el identificador
+  Main_frame_diff.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Main_frame_diff.cpp(1,1): error C2059: error de sintaxis: '/'
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Main_frame_diff.cpp(1,2): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+C:\Users\57300\Desktop\Pro Image\Taller_colores\frame_diff.h(1,2): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\cvdef.h(64,14): error C2143: error de sintaxis: falta ';' delante de '{'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\cvdef.h(64,14): error C2447: '{': falta el encabezado de función (¿lista formal de estilo anterior?)
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(443,1): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(443,26): error C2143: error de sintaxis: falta ';' delante de '&'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(443,28): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(443,28): error C2530: 'cv::InputArray': se deben inicializar las referencias
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(444,9): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(444,9): error C2378: 'cv::InputArray': nueva definición; no se puede sobrecargar el símbolo con typedef
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\mat.hpp(443,28):
+      vea la declaración de 'cv::InputArray'
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(444,20): error C2146: error de sintaxis: falta ';' delante del identificador 'InputArrayOfArrays'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(444,20): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(445,1): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(445,27): error C2143: error de sintaxis: falta ';' delante de '&'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(445,29): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(445,29): error C2530: 'cv::OutputArray': se deben inicializar las referencias
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(446,9): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(446,9): error C2378: 'cv::OutputArray': nueva definición; no se puede sobrecargar el símbolo con typedef
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\mat.hpp(445,29):
+      vea la declaración de 'cv::OutputArray'
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(446,21): error C2146: error de sintaxis: falta ';' delante del identificador 'OutputArrayOfArrays'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(446,21): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(447,1): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(447,32): error C2143: error de sintaxis: falta ';' delante de '&'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(447,34): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(447,34): error C2530: 'cv::InputOutputArray': se deben inicializar las referencias
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(448,9): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(448,9): error C2378: 'cv::InputOutputArray': nueva definición; no se puede sobrecargar el símbolo con typedef
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\mat.hpp(447,34):
+      vea la declaración de 'cv::InputOutputArray'
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(448,26): error C2146: error de sintaxis: falta ';' delante del identificador 'InputOutputArrayOfArrays'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(448,26): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(466,12): error C4430: falta el especificador de tipo; se presupone int. Nota: C++ no admite default-int
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(466,12): error C2040: 'cv::InputOutputArray: 'int' se diferencia en los niveles de direccionamiento indirecto de 'int &'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(466,29): error C2146: error de sintaxis: falta ';' delante del identificador 'noArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1242,18): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1250,18): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1250,10): error C2535: 'void cv::Mat::copyTo(void) const': función miembro ya definida o declarada
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1242,10):
+      vea la declaración de 'cv::Mat::copyTo'
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1265,21): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1287,16): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1375,17): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1384,15): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(1394,16): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2509,18): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2511,18): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2511,10): error C2535: 'void cv::UMat::copyTo(void) const': función miembro ya definida o declarada
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2509,10):
+      vea la declaración de 'cv::UMat::copyTo'
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2513,21): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2520,17): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2531,14): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core\mat.hpp(2534,16): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(294,19): error C2182: 'copyMakeBorder': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(294,45): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(337,19): error C2182: 'add': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(337,34): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(380,19): error C2182: 'subtract': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(380,39): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(408,19): error C2182: 'multiply': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(408,39): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(439,19): error C2182: 'divide': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(439,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(443,40): error C2061: error de sintaxis: identificador 'InputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(443,19): error C2365: 'cv::divide': nueva definición; la definición anterior era 'variable de datos'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(439,19):
+      vea la declaración de 'cv::divide'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(464,19): error C2182: 'scaleAdd': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(464,39): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(488,19): error C2182: 'addWeighted': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(488,42): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(516,19): error C2182: 'convertScaleAbs': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(516,46): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(531,19): error C2182: 'convertFp16': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(531,42): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(551,19): error C2182: 'LUT': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(551,34): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(560,47): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(578,42): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(597,43): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(635,19): error C2182: 'findNonZero': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(635,43): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(648,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(670,19): error C2182: 'meanStdDev': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(670,41): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(709,21): error C2365: 'cv::norm': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(709,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(722,21): error C2365: 'cv::norm': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(722,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(749,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(756,19): error C2182: 'batchDistance': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(756,44): error C2146: error de sintaxis: falta ')' delante del identificador 'src1'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(820,19): error C2182: 'normalize': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(820,19): error C2365: 'cv::normalize': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core\matx.hpp(470,14):
+      vea la declaración de 'cv::normalize'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(820,41): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(858,19): error C2182: 'minMaxLoc': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(858,40): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(877,19): error C2182: 'reduceArgMin': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(877,43): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(894,19): error C2182: 'reduceArgMax': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(894,43): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(916,17): error C2182: 'minMaxIdx': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(916,38): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(928,17): error C2365: 'cv::minMaxLoc': nueva definición; la definición anterior era 'variable de datos'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(858,19):
+      vea la declaración de 'cv::minMaxLoc'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(955,19): error C2182: 'reduce': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(955,37): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(976,52): error C2061: error de sintaxis: identificador 'OutputArray'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(984,19): error C2182: 'merge': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(984,19): error C2365: 'cv::merge': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(976,17):
+      vea la declaración de 'cv::merge'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(984,44): error C2146: error de sintaxis: falta ')' delante del identificador 'mv'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1007,19): error C2182: 'split': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1007,19): error C2365: 'cv::split': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(1001,17):
+      vea la declaración de 'cv::split'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1007,36): error C2146: error de sintaxis: falta ')' delante del identificador 'm'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1067,17): error C2182: 'mixChannels': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1067,17): error C2365: 'cv::mixChannels': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(1050,17):
+      vea la declaración de 'cv::mixChannels'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1067,48): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1083,19): error C2182: 'mixChannels': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1083,19): error C2365: 'cv::mixChannels': nueva definición; la definición anterior era 'función'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+      C:\openCV\opencv\build\include\opencv2\core.hpp(1050,17):
+      vea la declaración de 'cv::mixChannels'
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1083,50): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1092,19): error C2182: 'extractChannel': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1092,45): error C2146: error de sintaxis: falta ')' delante del identificador 'src'
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1100,19): error C2182: 'insertChannel': este uso de 'void' no es válido
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+C:\openCV\opencv\build\include\opencv2\core.hpp(1100,19): error C1003: el recuento de errores supera 100; se detiene la compilación
+  (compilando archivo de origen "Main_frame_diff.cpp")
+  
+  gmm_segmenter.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\gmm_segmenter.h(27,4): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+  (compilando archivo de origen "gmm_segmenter.cpp")
+  
+  main_gmm.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\gmm_segmenter.h(27,4): error C2014: el comando de preprocesador debe empezar con un primer espacio que no esté en blanco
+  (compilando archivo de origen "main_gmm.cpp")
+  
+  Generando código...
